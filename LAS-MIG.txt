@@ -1,0 +1,10 @@
+GIRMEK – DESIGNFÖRSLAG
+Ladda upp hela innehållet i denna mapp. Behåll assets-mappen.
+
+Statisk HTML: fungerar på GitHub Pages och webbhotell. Formuläret öppnar besökarens mejlprogram, och en separat länk går till det befintliga kontaktformuläret. Ingen betalning eller order registreras av denna sida.
+
+Originalbild i heron har en lugn rörelse, med pausknapp och stöd för minskad rörelse. Originalets produktfilm finns i dokumentbanken, klicka för att ladda YouTube.
+
+SEO: unika titlar, beskrivningar, strukturerad företagsdata och sitemap. Förslaget är avsiktligt noindex. Inför publicering på riktig domän: ta bort noindex/robots-blockering, ange rätt canonical/absoluta OG-adresser, granska alla priser/dokument och skapa serveromdirigeringar från gamla URL:er. Ingen garanterad Google-placering.
+
+Bilder och produktdata hämtade från girmek.se. Granska uppgifter och aktuella produktgodkännanden med Girmek innan skarp lansering.
